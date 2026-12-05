@@ -137,6 +137,15 @@ export const translations = {
       buttonEn: "I'M OVER 18",
       buttonCn: "我年满18周岁",
       footer: "© 2026 ANGEL CUTIES COLLECTION. 版权所有。"
+    },
+    maintenance: {
+      badge: "系统维护中",
+      title: "网站维护升级中",
+      subtitle: "暂不开放访问",
+      message: "我们正在对网站进行升级与维护，期间暂时停止访问站内所有页面。\n感谢您的理解与耐心等待，我们很快就会回来。",
+      statusLabel: "当前状态",
+      statusValue: "升级维护中 · 请稍后再试",
+      footer: "© 2026 ANGEL CUTIES COLLECTION. 版权所有。"
     }
   },
   en: {
@@ -272,6 +281,15 @@ export const translations = {
       message: "Welcome to <span class='text-[#F05C88] font-bold'>Angel Cuties</span>,\nAn exclusive paradise open only to adults,\nUnleash your desires and charm, explore heart-fluttering encounters,\nAnd enjoy a passionate, interactive experience.",
       buttonEn: "I'M OVER 18",
       buttonCn: "I AM 18+",
+      footer: "© 2026 ANGEL CUTIES COLLECTION. All rights reserved."
+    },
+    maintenance: {
+      badge: "MAINTENANCE",
+      title: "Under Maintenance",
+      subtitle: "Temporarily Unavailable",
+      message: "We are currently performing scheduled upgrades and maintenance.\nAccess to the rest of the site is temporarily paused. Thank you for your patience — we will be back shortly.",
+      statusLabel: "Status",
+      statusValue: "Upgrading · Please check back soon",
       footer: "© 2026 ANGEL CUTIES COLLECTION. All rights reserved."
     }
   }

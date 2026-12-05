@@ -5,6 +5,8 @@ import ConciergeBar from "../components/layout/ConciergeBar";
 import Footer from "../components/layout/Footer";
 import { LanguageProvider } from "../context/LanguageContext";
 import AgeGate from "../components/common/AgeGate";
+import MaintenancePage from "../components/common/MaintenancePage";
+import { MAINTENANCE_MODE } from "../lib/maintenance";
 
 const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat" });
 const cormorant = Cormorant({ subsets: ["latin"], variable: "--font-cormorant" });
@@ -21,24 +23,37 @@ const notoSerifCN = Noto_Serif_SC({
   display: 'swap',
 });
 
-export const metadata = {
-  title: "Angel Cuties Collection | High-End Service",
-  description: "A premium, editorial collection of sophisticated relaxation services.",
-};
+export const metadata = MAINTENANCE_MODE
+  ? {
+      title: "网站维护中 | Under Maintenance — Angel Cuties",
+      description: "Site is currently undergoing scheduled maintenance.",
+      robots: {
+        index: false,
+        follow: false,
+      },
+    }
+  : {
+      title: "Angel Cuties Collection | High-End Service",
+      description: "A premium, editorial collection of sophisticated relaxation services.",
+    };
 
 export default function RootLayout({
   children,
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="cn" suppressHydrationWarning>
       <body suppressHydrationWarning className={`${montserrat.variable} ${cormorant.variable} ${notoSansCN.variable} ${notoSerifCN.variable} font-sans antialiased bg-[#FFE3EC] text-[#593A48]`}>
         <LanguageProvider>
-          <AgeGate>
-            <Navbar />
-            {children}
-            <Footer />
-            <ConciergeBar />
-          </AgeGate>
+          {MAINTENANCE_MODE ? (
+            <MaintenancePage />
+          ) : (
+            <AgeGate>
+              <Navbar />
+              {children}
+              <Footer />
+              <ConciergeBar />
+            </AgeGate>
+          )}
         </LanguageProvider>
       </body>
     </html>
