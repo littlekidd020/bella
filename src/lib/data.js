@@ -272,7 +272,7 @@ export const girls = [
   {
     id: 116,
     name: { en: "Duona", cn: "多娜" },
-    status: "available",
+    status: "hidden",
     verified: true,
     location: "CBD",
     stats: {
