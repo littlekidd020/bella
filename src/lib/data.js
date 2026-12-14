@@ -1,5 +1,43 @@
 export const girls = [
   {
+    id: 120,
+    name: { en: "Mumu", cn: "沐沐" },
+    status: "available",
+    verified: true,
+    location: "CBD",
+    stats: {
+      age: 21,
+      height: "162cm",
+      weight: "47kg",
+      cup: "34C (Natural)",
+      nationality: "Chinese",
+    },
+    image: "/images/girls/mumu/cover.webp",
+    description: {
+      en: "Adorable, sweet, and irresistibly cute! 21-year-old Mumu is now serving Auckland CBD. Standing at 162cm and 47kg with fair porcelain skin and natural 34C curves, she has a gentle, obedient personality and an affectionate kitten-like girlfriend vibe. Verified real photos. Her standard package ($320/1h) includes shower together, protected oral, teasing, roleplay, uniform roleplay, stockings, and 1 round. Upgrade to VIP ($400/1h) for water BJ, French kissing, breast massage, mutual oral (69), natural BJ, stockings body slide, uniform roleplay, and 2 rounds.",
+      cn: "🆕奶萌奶萌的小可爱！21岁的沐沐（Mumu）现已在奥克兰市区 CBD 为您提供陪伴。她身高 162cm，体重 47kg，皮肤白皙细腻，拥有纯天然 34C 丰满美胸。性格乖巧温柔，小猫咪一样的女友感十足，照片均为本人真实拍摄。标准套餐（$320/1h）包含双人陪浴、带套口吹、调情互动、角色扮演、制服诱惑、丝袜及做 1 次；VIP 尊享升级（$400/1h）包含双人陪浴、水中箫、深情亲吻、胸推漫游、69 互动、无套口吹、丝袜漫游、制服诱惑及做 2 次。",
+    },
+    price: "$320 / 1h · $400 / 1h (VIP)",
+    services: {
+      en: [
+        "Standard Package ($320/1h): Shower together, protected oral, teasing, roleplay, uniform roleplay, stockings, 1 round",
+        "VIP Package ($400/1h): Shower together, water BJ, French kissing, breast massage, mutual oral (69), natural BJ, stockings body slide, uniform roleplay, 2 rounds",
+      ],
+      cn: [
+        "标准套餐 ($320/1h)：双人陪浴、带套口吹、调情互动、角色扮演、制服诱惑、丝袜、做1次",
+        "VIP尊享升级 ($400/1h)：双人陪浴、水中箫、深情亲吻、胸推漫游、69互动、无套口吹、丝袜漫游、制服诱惑、做2次",
+      ],
+    },
+    gallery: [
+      "/images/girls/mumu/cover.webp",
+      "/images/girls/mumu/1.webp",
+      "/images/girls/mumu/2.webp",
+      "/images/girls/mumu/3.webp",
+      "/images/girls/mumu/data1.webp",
+      "/images/girls/mumu/data2.webp",
+    ],
+  },
+  {
     id: 119,
     name: { en: "Yuner", cn: "小允儿" },
     status: "leave",
