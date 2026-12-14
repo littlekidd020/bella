@@ -2730,7 +2730,7 @@ name: { en: "Yuwei", cn: "雨薇" },
     ],},
   {id: 70,
     name: { en: "Youzicha", cn: "柚子茶" },
-    status: "working",
+    status: "leave",
     verified: true,
     location: "CBD",
     stats: {
