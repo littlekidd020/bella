@@ -105,7 +105,7 @@ export const girls = [
   {
     id: 110,
     name: { en: "Zhixin", cn: "智欣" },
-    status: "working",
+    status: "hidden",
     verified: true,
     location: "CBD",
     stats: {
