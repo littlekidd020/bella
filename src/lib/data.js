@@ -2,7 +2,7 @@ export const girls = [
   {
     id: 119,
     name: { en: "Yuner", cn: "小允儿" },
-    status: "available",
+    status: "leave",
     verified: true,
     location: "CBD",
     stats: {
@@ -61,7 +61,7 @@ export const girls = [
   {
     id: 118,
     name: { en: "Mengmeng", cn: "梦梦" },
-    status: "available",
+    status: "leave",
     verified: true,
     location: "CBD",
     stats: {
