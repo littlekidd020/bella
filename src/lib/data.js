@@ -221,7 +221,7 @@ export const girls = [
   {
     id: 122,
     name: { en: "Fifi", cn: "Fifi" },
-    status: "available",
+    status: "hidden",
     verified: true,
     location: "CBD",
     stats: {
