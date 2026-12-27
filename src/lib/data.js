@@ -63,7 +63,7 @@ export const girls = [
   {
     id: 121,
     name: { en: "Xun", cn: "小薰" },
-    status: "available",
+    status: "leave",
     verified: true,
     location: "CBD",
     stats: {
@@ -172,7 +172,7 @@ export const girls = [
   {
     id: 123,
     name: { en: "Oli (Blind Box)", cn: "Oli（盲盒）" },
-    status: "available",
+    status: "leave",
     verified: true,
     location: "CBD",
     stats: {
@@ -334,7 +334,7 @@ export const girls = [
   {
     id: 120,
     name: { en: "Mumu", cn: "沐沐" },
-    status: "available",
+    status: "leave",
     verified: true,
     location: "CBD",
     stats: {
